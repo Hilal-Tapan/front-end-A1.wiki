@@ -5,7 +5,7 @@
 
 ## Configuration
 * [Text Editor](https://github.com/Hilal-Tapan/front-end-A1/wiki/Text-Editor)
-* [Coding standards](https://github.com/Hilal-Tapan/blok-tech/wiki/standards)
+* [Coding standards](https://github.com/Hilal-Tapan/front-end-A1/wiki/Coding-standards)
 
 ## Client-side
 * [JavaScript concepts](https://github.com/Hilal-Tapan/blok-tech/wiki/javascript)
