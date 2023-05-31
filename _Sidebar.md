@@ -1,7 +1,7 @@
 ## Concept
 * [Ideas & Concept](https://github.com/Hilal-Tapan/blok-tech/wiki/concept)
 * [Requirements](https://github.com/Hilal-Tapan/front-end-A1/wiki/Requirements)
-* [Design & Styling](https://github.com/Hilal-Tapan/blok-tech/wiki/design-&-styling)
+* [Design & Styling](https://github.com/Hilal-Tapan/front-end-A1/wiki/Styling)
 
 ## Configuration
 * [Text Editor](https://github.com/Hilal-Tapan/front-end-A1/wiki/Text-Editor)
