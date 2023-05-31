@@ -1,2 +1,2 @@
 # Welkom bij de katten generator Wiki
-Welkom bij de willekeurige katten generator. Dit is een webpagina van één pagina die zowel een API van derden als WebAPI's gebruikt. Je kunt willekeurige katten halen en lachen om deze schattige wezens!
+Welkom bij de willekeurige katten generator. Dit is een webpagina van één pagina die zowel een API van derden als WebAPI's gebruikt. Je kunt willekeurige katten fetchen en de leuke foto's bekijken.
