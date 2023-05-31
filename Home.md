@@ -1,1 +1,2 @@
+# Cat generator
 Welkom bij de willekeurige kattengenerator. Dit is een webpagina van één pagina die zowel een API van derden als WebAPI's gebruikt. Je kunt willekeurige katten halen en lachen om deze schattige wezens!
