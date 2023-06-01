@@ -3,6 +3,8 @@
 
 Het woord progressief in progressieve verbetering betekent het creëren van een ontwerp dat een eenvoudigere maar nog steeds bruikbare ervaring biedt voor gebruikers van oudere browsers en apparaten met beperkte mogelijkheden, terwijl het tegelijkertijd een ontwerp is dat de gebruikerservaring verbetert naar een meer boeiende, volledig uitgeruste ervaring voor gebruikers van nieuwere browsers en apparaten met uitgebreidere mogelijkheden"(MDN contributors,2022).
 
+***
+
 # Mijn Implementaties
 ## Disabled button tijdens fetchen
 Mijn progressive enhancement is voornamelijk de shuffle button die word disabled tijdens het fetchen. Dit is zodat je niet opnieuw kan klikken terwijl er al een foto wordt gefetcht op dat moment. De web API's die ik hiervoor heb gebruikt zal ik nu uitleggen:
@@ -154,12 +156,16 @@ export function router() {
 }
 ```
 
+***
+
 ### Window.location & Window.addEventListener
 **Window.location** =
 Krijgt/stelt de locatie, of huidige URL, van het windowObject in.
 
 **Window.addEventListener** = 
 Registreert een eventHandler voor een specifiek eventType in het venster.
+
+***
 
 ## Conclusie
 Voor dit project heb ik dus gebruik gemaakt van de volgende web API's:
