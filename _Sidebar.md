@@ -1,5 +1,5 @@
 ## Concept
-* [Ideas & Concept](https://github.com/Hilal-Tapan/blok-tech/wiki/concept)
+* [Concept]()
 * [Requirements](https://github.com/Hilal-Tapan/front-end-A1/wiki/Requirements)
 * [Design & Styling](https://github.com/Hilal-Tapan/front-end-A1/wiki/Styling)
 
