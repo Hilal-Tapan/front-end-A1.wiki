@@ -1,5 +1,5 @@
 ## Concept
-* [Concept]()
+* [Concept](https://github.com/Hilal-Tapan/front-end-A1/wiki/concept)
 * [Requirements](https://github.com/Hilal-Tapan/front-end-A1/wiki/Requirements)
 * [Design & Styling](https://github.com/Hilal-Tapan/front-end-A1/wiki/Styling)
 
