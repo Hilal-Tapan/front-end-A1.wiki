@@ -74,6 +74,8 @@ Daarna wordt een timeout van 1 seconde (1000 milliseconden) ingesteld met behulp
 ## Checken of je internet hebt
 Het is belangrijk om feedback te weten of de gebruiker online is om een optimale ervaring te hebben. Hiervoor heb ik **navigator.online** gebruikt om een message te displayen als iemand geen internet heeft.
 
+![online](https://github.com/Hilal-Tapan/front-end-A1/blob/main/images/offline.png)
+
 ### navigator.onLine
 Checken of je offline bent en een message displayen.
 
