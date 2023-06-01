@@ -122,6 +122,14 @@ if (!navigator.onLine) {
 }
 ```
 
+## Fallback
+Als fallback die ik heb voor als javaScript niet werkt of uitstaat, is een noScript tag.
+
+Een <noscript>-tag is een HTML-element dat wordt gebruikt om inhoud weer te geven voor gebruikers die JavaScript hebben uitgeschakeld in hun webbrowser.
+
+Wanneer een webpagina wordt geladen, wordt normaal gesproken de JavaScript-code uitgevoerd om dynamische elementen en functionaliteit toe te voegen. Als JavaScript echter is uitgeschakeld in de browserinstellingen van een gebruiker, worden de JavaScript-gebaseerde functies niet correct weergegeven of uitgevoerd.
+
+Met de <noscript>-tag kun je alternatieve inhoud aanbieden voor gebruikers zonder JavaScript. Binnen de <noscript>-tag kun je HTML-code plaatsen die wordt weergegeven wanneer JavaScript is uitgeschakeld. Dit kan nuttig zijn om ervoor te zorgen dat de basisfunctionaliteit van je website beschikbaar blijft voor gebruikers die geen JavaScript ondersteunen.
 
 
 
