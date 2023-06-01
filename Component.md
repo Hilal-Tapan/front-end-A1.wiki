@@ -70,6 +70,8 @@ Daarna wordt een timeout van 1 seconde (1000 milliseconden) ingesteld met behulp
 ***
 
 ## Checken of je internet hebt
+Het is belangrijk om feedback te weten of de gebruiker online is om een optimale ervaring te hebben. Hiervoor heb ik **navigator.online** gebruikt om een message te displayen als iemand geen internet heeft.
+
 ### navigator.onLine
 Checken of je offline bent en een message displayen.
 
@@ -107,6 +109,7 @@ if (!navigator.onLine) {
 ## Hash change
 "**De HashChangeEvent-interface** vertegenwoordigt gebeurtenissen die worden geactiveerd wanneer de fragment-ID van de URL is gewijzigd.
 De fragment-ID is het deel van de URL dat volgt op (en het #-symbool bevat)."
+Ik heb gebruik gemaakt van een hash change omdat ik als herkanser maar 1 module hoefde uit te werken van blok tech. Hiervoor leek het me handig om een single page application (SPA) te maken. Door het gebruik van hashchange-event kunnen specifieke acties of functionaliteiten worden uitgevoerd wanneer de ankerwaarde verandert. Hierdoor kan de inhoud van de pagina dynamisch worden bijgewerkt zonder de hele pagina opnieuw te laden.
 
 ### HashChangeEvent 
 ```js
@@ -158,6 +161,4 @@ Krijgt/stelt de locatie, of huidige URL, van het windowObject in.
 **Window.addEventListener** = 
 Registreert een eventHandler voor een specifiek eventType in het venster.
 
-***
 
-## No script tag
