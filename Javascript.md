@@ -131,5 +131,8 @@ Wanneer een webpagina wordt geladen, wordt normaal gesproken de JavaScript-code 
 
 Met de <noscript>-tag kun je alternatieve inhoud aanbieden voor gebruikers zonder JavaScript. Binnen de <noscript>-tag kun je HTML-code plaatsen die wordt weergegeven wanneer JavaScript is uitgeschakeld. Dit kan nuttig zijn om ervoor te zorgen dat de basisfunctionaliteit van je website beschikbaar blijft voor gebruikers die geen JavaScript ondersteunen.
 
+![noscript](https://github.com/Hilal-Tapan/front-end-A1/blob/main/images/no-js.png)
+
+Zoals te zien is op de afbeelding heb ik in deze tag een tekst en een katten img geplaatst, dat als ze meer katten foto's willen ze javascript aan moeten zetten.
 
 
