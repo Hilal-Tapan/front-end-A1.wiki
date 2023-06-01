@@ -5,9 +5,30 @@ Het woord progressief in progressieve verbetering betekent het creëren van een 
 
 # Mijn Implementaties
 ## Disabled button tijdens fetchen
-Mijn progressive enhancement is voornamelijk de shuffle button die word disabled tijdens het fetchen. Dit is zodat je niet opnieuw kan klikken terwijl er al een foto wordt gegenereerd. De web API's die ik hiervoor heb gebruikt zal ik nu uitleggen:
+Mijn progressive enhancement is voornamelijk de shuffle button die word disabled tijdens het fetchen. Dit is zodat je niet opnieuw kan klikken terwijl er al een foto wordt gefetcht op dat moment. De web API's die ik hiervoor heb gebruikt zal ik nu uitleggen:
 
 ### HTMLButtonElement.disabled 
+"Een boolean waarde die aangeeft of het besturingselement is disabled, wat betekent dat er geen klikken worden geaccepteerd."
+
+```js
+const element = (element) => {
+    return document.querySelector(element)
+}
+
+const deButton = element('button')
+
+export function startLoading() {
+    deButton.setAttribute("disabled", true)
+    deButton.innerHTML = 'loading'
+}
+
+export function stopLoading() {
+    deButton.removeAttribute("disabled")
+    deButton.innerHTML = 'shuffle'
+}
+```
+Deze code definieert de functies startLoading en stopLoading, die een knop uitschakelt en de tekst van de knop wijzigt. De knop die wordt bediend, wordt geselecteerd met behulp van de element-functie, die een element in de DOM selecteert op basis van een opgegeven argument (in dit geval 'button').
+
 ### setTimeout
 ### HTMLElement -> setAttribute and removeAttribute
 
