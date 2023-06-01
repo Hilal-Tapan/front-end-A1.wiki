@@ -9,4 +9,4 @@
 
 ## Client-side
 * [JavaScript concepts](https://github.com/Hilal-Tapan/front-end-A1/wiki/Javascript)
-* [Component](https://github.com/Hilal-Tapan/blok-tech/wiki/component)
+* [Component](https://github.com/Hilal-Tapan/front-end-A1/wiki/Component)
