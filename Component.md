@@ -161,4 +161,12 @@ Krijgt/stelt de locatie, of huidige URL, van het windowObject in.
 **Window.addEventListener** = 
 Registreert een eventHandler voor een specifiek eventType in het venster.
 
+## Conclusie
+Voor dit project heb ik dus gebruik gemaakt van de volgende web API's:
+* HTMLElement -> setAttribute and removeAttribute
+* setTimeout
+* navigator.onLine
+* HashChangeEvent
+* Window.location & Window.addEventListener
+
 
